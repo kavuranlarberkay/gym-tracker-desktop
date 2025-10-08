@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="App">
+        <header class="header">
+            <h1>Gym Tracker</h1>
+        </header>
+
+        <div id="weekSlider" class="week-slider hidden">
+            <button id="prevWeekBtn" class="week-nav-btn">←</button>
+            <div id="weekDisplay" class="week-display">Week 1</div>
+            <button id="nextWeekBtn" class="week-nav-btn">→</button>
+        </div>
+
+        <div class="action-bar">
+            <button id="addMovementBtn" class="add-movement-btn">+ Add Movement</button>
+            <div id="weightInputSection" class="weight-input-section hidden">
+                <input type="number" id="weightInput" placeholder="Weight (kg)" step="0.5">
+                <input type="number" id="repsInput" placeholder="Reps" value="1">
+                <button id="addEntryBtn" class="add-entry-btn">Add</button>
+            </div>
+        </div>
+
+        <div id="movementSelection" class="movement-selection hidden">
+            <div class="movement-btn" data-movement="bench-press">Bench Press</div>
+            <div class="movement-btn" data-movement="squat">Squat</div>
+            <div class="movement-btn" data-movement="deadlift">Deadlift</div>
+            <div class="movement-btn" data-movement="overhead-press">Overhead Press</div>
+            <div class="movement-btn" data-movement="barbell-row">Barbell Row</div>
+            <div class="movement-btn" data-movement="bicep-curl">Bicep Curl</div>
+            <div class="movement-btn" data-movement="tricep-extension">Tricep Extension</div>
+            <div class="movement-btn" data-movement="lat-pulldown">Lat Pulldown</div>
+            <div class="movement-btn" data-movement="leg-press">Leg Press</div>
+        </div>
+
+        <div id="dataContainer" class="data-container">
+            <div class="empty-state">
+                <p>Select a movement to start tracking</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
